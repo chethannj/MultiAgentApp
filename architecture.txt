@@ -1,0 +1,11 @@
+User Task
+   ↓
+Planner Agent → breaks task into steps
+   ↓
+Coder Agent → writes code
+   ↓
+Tester Agent → generates tests
+   ↓
+Reviewer Agent → reviews quality
+   ↓
+Manager Agent → decides retry or success
